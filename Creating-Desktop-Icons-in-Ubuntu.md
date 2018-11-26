@@ -15,6 +15,8 @@ Terminal=false
 Type=Application
 Categories=Utility;Application;
 
+[stats.desktop script](https://github.com/jesse-hdz/itc-136/blob/master/stats.desktop)
+
 4. _Type:_
 Esc : wq (to save script)
 
