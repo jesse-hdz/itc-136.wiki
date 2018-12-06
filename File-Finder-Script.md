@@ -4,6 +4,7 @@ Clone the repository to your local environment.
 
 _To run script_ -- 
 _Type in terminal_: bash "filefinder.sh" 
+
 Upon request, insert the file needing to be found.
 
 You will receive a few responses based on the file name entered.
