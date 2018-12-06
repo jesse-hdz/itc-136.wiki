@@ -1,6 +1,6 @@
 _In terminal_:
 
-Clone the repository to your local environment.
+Clone the [repository](https://github.com/jesse-hdz/itc-136/blob/master/filefinder.sh) to your local environment.
 
 _To run script_ -- 
 _Type in terminal_: bash "filefinder.sh" 
